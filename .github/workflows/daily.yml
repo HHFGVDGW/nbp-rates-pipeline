@@ -1,0 +1,51 @@
+name: Codzienne kursy
+
+on:
+  schedule:
+    - cron: "17 13 * * 1-5"
+  workflow_dispatch:
+    inputs:
+      start:
+        description: "Pobierz historię od dnia (RRRR-MM-DD), puste = ostatni tydzień"
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily
+
+jobs:
+  etl:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:17
+        env:
+          POSTGRES_USER: nbp
+          POSTGRES_PASSWORD: nbp
+          POSTGRES_DB: nbp
+        ports: ["5432:5432"]
+        options: --health-cmd "pg_isready -U nbp" --health-interval 3s --health-retries 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements*.txt
+      - run: pip install -r requirements.txt
+      - name: Odtworzenie bazy z plików
+        run: python -m nbp rebuild
+      - name: Pobranie i załadowanie kursów
+        env:
+          START: ${{ inputs.start }}
+        run: python -m nbp run ${START:+--start "$START"}
+      - name: Zapis danych w repozytorium
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet && exit 0
+          git commit -m "Kursy NBP $(date +%F)"
+          git push
