@@ -1,0 +1,167 @@
+{
+ "table": "A",
+ "no": "058/A/NBP/2026",
+ "effectiveDate": "2026-03-25",
+ "rates": [
+  {
+   "currency": "bat (Tajlandia)",
+   "code": "THB",
+   "mid": 0.1127
+  },
+  {
+   "currency": "dolar amerykański",
+   "code": "USD",
+   "mid": 3.6803
+  },
+  {
+   "currency": "dolar australijski",
+   "code": "AUD",
+   "mid": 2.5649
+  },
+  {
+   "currency": "dolar Hongkongu",
+   "code": "HKD",
+   "mid": 0.4706
+  },
+  {
+   "currency": "dolar kanadyjski",
+   "code": "CAD",
+   "mid": 2.6684
+  },
+  {
+   "currency": "dolar nowozelandzki",
+   "code": "NZD",
+   "mid": 2.1413
+  },
+  {
+   "currency": "dolar singapurski",
+   "code": "SGD",
+   "mid": 2.8763
+  },
+  {
+   "currency": "euro",
+   "code": "EUR",
+   "mid": 4.2692
+  },
+  {
+   "currency": "forint (Węgry)",
+   "code": "HUF",
+   "mid": 0.010976
+  },
+  {
+   "currency": "frank szwajcarski",
+   "code": "CHF",
+   "mid": 4.6592
+  },
+  {
+   "currency": "funt szterling",
+   "code": "GBP",
+   "mid": 4.9306
+  },
+  {
+   "currency": "hrywna (Ukraina)",
+   "code": "UAH",
+   "mid": 0.0838
+  },
+  {
+   "currency": "jen (Japonia)",
+   "code": "JPY",
+   "mid": 0.023163
+  },
+  {
+   "currency": "korona czeska",
+   "code": "CZK",
+   "mid": 0.1748
+  },
+  {
+   "currency": "korona duńska",
+   "code": "DKK",
+   "mid": 0.5713
+  },
+  {
+   "currency": "korona islandzka",
+   "code": "ISK",
+   "mid": 0.029688
+  },
+  {
+   "currency": "korona norweska",
+   "code": "NOK",
+   "mid": 0.378
+  },
+  {
+   "currency": "korona szwedzka",
+   "code": "SEK",
+   "mid": 0.3948
+  },
+  {
+   "currency": "lej rumuński",
+   "code": "RON",
+   "mid": 0.838
+  },
+  {
+   "currency": "lira turecka",
+   "code": "TRY",
+   "mid": 0.0829
+  },
+  {
+   "currency": "nowy izraelski szekel",
+   "code": "ILS",
+   "mid": 1.1803
+  },
+  {
+   "currency": "peso chilijskie",
+   "code": "CLP",
+   "mid": 0.004014
+  },
+  {
+   "currency": "peso filipińskie",
+   "code": "PHP",
+   "mid": 0.0613
+  },
+  {
+   "currency": "peso meksykańskie",
+   "code": "MXN",
+   "mid": 0.2077
+  },
+  {
+   "currency": "rand (Republika Południowej Afryki)",
+   "code": "ZAR",
+   "mid": 0.2181
+  },
+  {
+   "currency": "real (Brazylia)",
+   "code": "BRL",
+   "mid": 0.7033
+  },
+  {
+   "currency": "ringgit (Malezja)",
+   "code": "MYR",
+   "mid": 0.9282
+  },
+  {
+   "currency": "rupia indonezyjska",
+   "code": "IDR",
+   "mid": 0.00021766
+  },
+  {
+   "currency": "rupia indyjska",
+   "code": "INR",
+   "mid": 0.039139
+  },
+  {
+   "currency": "won południowokoreański",
+   "code": "KRW",
+   "mid": 0.002454
+  },
+  {
+   "currency": "yuan renminbi (Chiny)",
+   "code": "CNY",
+   "mid": 0.5334
+  },
+  {
+   "currency": "SDR (MFW)",
+   "code": "XDR",
+   "mid": 5.0315
+  }
+ ]
+}

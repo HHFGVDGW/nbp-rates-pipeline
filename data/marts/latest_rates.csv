@@ -1,0 +1,33 @@
+data,waluta,nazwa,kurs_pln,zmiana_proc,srednia_30_notowan
+2026-12-23,AUD,dolar australijski,2.6973,0.35,2.697743
+2026-12-23,BRL,real (Brazylia),0.734,0.14,0.71431
+2026-12-23,CAD,dolar kanadyjski,2.8925,0.45,2.855487
+2026-12-23,CHF,frank szwajcarski,4.7951,0.27,4.809247
+2026-12-23,CLP,peso chilijskie,0.004086,-0.80,0.004011
+2026-12-23,CNY,yuan renminbi (Chiny),0.6199,0.50,0.61225
+2026-12-23,CZK,korona czeska,0.1815,0.06,0.181887
+2026-12-23,DKK,korona duńska,0.5938,0.17,0.594623
+2026-12-23,EUR,euro,4.4388,0.16,4.444633
+2026-12-23,GBP,funt szterling,5.3042,0.32,5.31727
+2026-12-23,HKD,dolar Hongkongu,0.5302,0.44,0.521643
+2026-12-23,HUF,forint (Węgry),0.012093,-0.26,0.012068
+2026-12-23,IDR,rupia indonezyjska,0.00022547,0.48,0.000223
+2026-12-23,ILS,nowy izraelski szekel,1.2507,0.68,1.239867
+2026-12-23,INR,rupia indyjska,0.044737,0.37,0.04405
+2026-12-23,ISK,korona islandzka,0.032686,0.31,0.032493
+2026-12-23,JPY,jen (Japonia),0.025678,0.30,0.025475
+2026-12-23,KRW,won południowokoreański,0.0031,0.36,0.003066
+2026-12-23,MXN,peso meksykańskie,0.2081,0.58,0.209743
+2026-12-23,MYR,ringgit (Malezja),0.9966,0.63,0.986983
+2026-12-23,NOK,korona norweska,0.4173,0.02,0.415583
+2026-12-23,NZD,dolar nowozelandzki,2.2299,0.24,2.21972
+2026-12-23,PHP,peso filipińskie,0.0647,0.47,0.063917
+2026-12-23,RON,lej rumuński,0.8297,0.16,0.831247
+2026-12-23,SEK,korona szwedzka,0.3951,0.23,0.396093
+2026-12-23,SGD,dolar singapurski,3.1928,0.39,3.159397
+2026-12-23,THB,bat (Tajlandia),0.1219,0.49,0.12035
+2026-12-23,TRY,lira turecka,0.0804,0.12,0.080227
+2026-12-23,UAH,hrywna (Ukraina),0.0923,0.87,0.090403
+2026-12-23,USD,dolar amerykański,4.1542,0.46,4.08789
+2026-12-23,XDR,SDR (MFW),5.5166,0.30,5.468247
+2026-12-23,ZAR,rand (Republika Południowej Afryki),0.233,0.22,0.234783
